@@ -4,7 +4,7 @@ import json, sys, urllib.request
 from itertools import product
 
 RACE_ID = "202606050811"
-URL = "https://race.netkeiba.com/api/api_get_jra_odds.html?race_id=%s&type=%d&action=init"
+URL = "https://race.netkeiba.com/api/api_get_jra_odds.html?race_id=%s&type=%d&action=update"
 
 # (名前, 1着, 2着, 3着, 1点金額)
 BOUGHT = [
